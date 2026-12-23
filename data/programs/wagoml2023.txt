@@ -1,0 +1,15 @@
+# WaGoML 2023 (7th WaGoML), held with SOCG 2023
+# source: https://users.cs.utah.edu/~jeffp/WaGoML/index2023.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Hubert Wagner {Hubert Wagner Dblpbbxehca} [organizer]; Jeff M. Phillips {Jeff M. Phillips Dblpbhxdjdd} [organizer]
+@session Programme | 
+@talk Topology of Artificial Neuron Activations | Bei Wang {Bei Wang Dblpaixgdjbyb}; Archit Rathore {Archit Rathore Dblpcfaxdihf}; Yichu Zhou {Yichu Zhou Dblpbgjxbcia}; Vivek Srikumar {Vivek Srikumar Dblpdhxee}
+@talk Topological Optimization with Big Steps | Arnur Nigmetov {Arnur Nigmetov Dblpbhdxehce}; Dmitriy Morozov {Dmitriy Morozov Dblpiaxffha}
+@talk A Normalized Bottleneck Distance on Persistence Diagrams and Homology Preservation under Dimension Reduction | Bala Krishnamoorthy {Bala Krishnamoorthy Dblpfdxgei}; Nathan May {Nathan May Dblpdejxchej}
+@invited Revisiting the Economics of Large Language Models with Neural Scaling Laws and Dynamic Sparsity | Anshumali Shrivastava {Anshumali Shrivastava Dblpgdxjici}
+@talk Topological Representation and Topological Uncertainty for Biomedical Image Analysis | Chao Chen {Chao Chen Dblpggxdabjybc}; Xiaoling Hu {Xiaoling Hu Dblpfjxbbbbdyc}; Dimitris Samaras {Dimitris Samaras Dblpsxdimitrissamaras}
+@talk GRIL: A 2-parameter Persistence Based Vectorization for Machine Learning | Shreyas N. Samaga {Shreyas N. Samaga Dblpcidxfigg}; Cheng Xin {Cheng Xin Dblpbgixijhc}; Soham Mukherjee {Soham Mukherjee Dblpccixjcdh}; Tamal K. Dey {Tamal K. Dey Dblpdxtamalkdey}
+@talk Improved stability results for the medial axis | Mathijs Wintraecken {Mathijs Wintraecken Dblpbehxfdhd}; Hana Dal Poz Kourimská {Hana Dal Poz Kourimská Dblpdccxjafe}; André Lieutier {André Lieutier Dblpbdxfahf}
+@talk Nearly Optimal Steiner Trees using Graph Neural Network Assisted Monte Carlo Tree Search | Reyan Ahmed {Reyan Ahmed Dblpbjixbajc}; Mithun Ghosh {Mithun Ghosh Dblpcdhxjice}; Kwang-Sung Jun {Kwang-Sung Jun Dblpiixiebb}; Stephen G. Kobourov {Stephen G. Kobourov Dblpjixcieb}

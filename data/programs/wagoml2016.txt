@@ -1,0 +1,15 @@
+# WaGoML 2016 (1st WaGoML), held with STOC 2016
+# source: http://sysrun.haifa.il.ibm.com/hrl/wogaml2016/program.shtml (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Jonathan Lenchner {Jonathan Lenchner Dblpffxebgb} [organizer]; Eli Packer {Eli Packer Dblpgaxecig} [organizer]; Jeff M. Phillips {Jeff M. Phillips Dblpbhxdjdd} [organizer]; Jinhui Xu {Jinhui Xu Dblpcexgedhyb} [organizer]
+@session Programme | 
+@invited New Algorithms for Similarity Search in High Dimensions | Piotr Indyk {Piotr Indyk Dblpixpiotrindyk}
+@talk High Dimensional Mode Estimation via Graphical Models | Chao Chen {Chao Chen Dblpggxdabjybc}
+@talk Declutter and Resample: Towards parameter free denoising | Mickaël Buchet {Mickaël Buchet Dblpbdbxggei}; Tamal K. Dey {Tamal K. Dey Dblpdxtamalkdey}; Jiayuan Wang {Jiayuan Wang Dblpbdaxhiee}; Yusu Wang {Yusu Wang Dblpcixfhefyb}
+@invited The Geometry of Interactive Learning | Sanjoy Dasgupta {Sanjoy Dasgupta Dblpdexfjgh}
+@talk Persistent Homology of Classifier Decision Boundaries | Kush R. Varshney {Kush R. Varshney Dblpacxdagj}; Karthikeyan Natesan Ramamurthy {Karthikeyan Natesan Ramamurthy Dblpfixhiaa}
+@talk Consistent Estimation of the Graphon Cluster Tree | Justin Eldridge {Justin Eldridge Dblpbgexhehd}; Mikhail Belkin {Mikhail Belkin Dblpebxcddh}; Yusu Wang {Yusu Wang Dblpcixfhefyb}
+@talk A Geometric Approach for K-Means Clustering with Distributed Dimensions | Hu Ding {Hu Ding Dblphexjhjeyd}; Yu Liu; Lingxiao Huang {Lingxiao Huang Dblpbbjxeibe}; Jian Li {Jian Li Dblpddxfeeiybf}
+@talk Global completability of matrix factorizations | Cyril J. Stark {Cyril J. Stark Dblpbfgxacji}

@@ -1,0 +1,17 @@
+# WaGoML 2021 (5th WaGoML), held with SOCG 2021
+# source: https://users.cs.utah.edu/~jeffp/WaGoML/index2021.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Hu Ding {Hu Ding Dblphexjhjeyd} [organizer]; Jeff M. Phillips {Jeff M. Phillips Dblpbhxdjdd} [organizer]
+@session Programme | 
+@invited Geometry and Landscape for Nonconvex Functions | Rong Ge {Rong Ge Dblpijxgigjyb}
+@talk Optimal Algorithms for Range Searching over Multi-Armed Bandits | Siddharth Barman {Siddharth Barman Dblpgdxehi}; Ramakrishnan Krishnamurthy {Ramakrishnan Krishnamurthy Dblpcjcxcggi}; Saladi Rahul {Saladi Rahul Dblpegxieaj}
+@talk Geometric Disentanglement by Random Convex Polytopes | Michael Joswig {Michael Joswig Dblpifxdgeb}; Marek Kaluba {Marek Kaluba Dblpcbixdidb}; Lukas Ruff {Lukas Ruff Dblpcccxjiei}
+@talk Obstructing Classification Via Projection | Pantea Haghighatkhah {Pantea Haghighatkhah Dblpcjdxggbe}; Wouter Meulemans {Wouter Meulemans Dblpdaxiede}; Bettina Speckmann {Bettina Speckmann Dblpsxbettinaspeckmann}; Jérôme Urhausen {Jérôme Urhausen Dblpbfdxbcjj}; Kevin Verbeek {Kevin Verbeek Dblphjxehei}
+@talk Classification based on Topological Data Analysis | Rolando Kindelan {Rolando Kindelan Dblpciexjfad}; José Frías {José Frías Dblpciexiigf}; Mauricio Cerda {Mauricio Cerda Dblpijxcgic}; Nancy Hitschfeld {Nancy Hitschfeld Dblphxnancyhitschfeldkahler}
+@talk Fuzzy Simplicial Networks: A Topology-Inspired Model to Improve Task Generalization in Few-shot Learning | Henry Kvinge {Henry Kvinge Dblpccdxedfg}; Zachary New {Zachary New Dblpchfxdfhj}; Nico Courts {Nico Courts Dblpchfxdchh}; Jung H. Lee {Jung H. Lee Dblpcjxbacjyc}; Lauren A. Phillips {Lauren A. Phillips Dblpchfxdcjc}; Courtney D. Corley {Courtney D. Corley Dblpchxbcgc}; Aaron Tuor {Aaron Tuor Dblpbjfxibgb}; Andrew Avila {Andrew Avila Dblpchfxdahf}; Nathan O. Hodas {Nathan O. Hodas Dblphexbbehb}
+@talk Geometric Message Passing Schemes with Cell Complex Neural Networks | Mustafa Hajij {Mustafa Hajij Dblpbifxbbbj}; Kyle Istvan {Kyle Istvan Dblpchexbaad}; Ghada Zamzmi {Ghada Zamzmi Dblpcfixijij}
+@talk Training Neural Networks is ER-complete | Mikkel Abrahamsen {Mikkel Abrahamsen Dblpbcjxgcdb}; Linda Kleist {Linda Kleist Dblpbfexfefh}; Tillmann Miltzow {Tillmann Miltzow Dblpdhxicba}
+@talk Truncated Log-concave Sampling with Reflective Hamiltonian Monte Carlo | Apostolos Chalkis {Apostolos Chalkis Dblpcbhxcaih}; Vissarion Fisikopoulos {Vissarion Fisikopoulos Dblpehxjdge}; Marios Papachristou {Marios Papachristou Dblpbebxgdgb}; Elias P. Tsigaridas {Elias P. Tsigaridas Dblphhxegje}
+@talk Boundary-Sensitive Approach for Approximate Nearest-Neighbor Classification | Alejandro Flores-Velazco {Alejandro Flores-Velazco Dblpfcxbbeja}; David M. Mount {David M. Mount Dblpmxdavidmmount}

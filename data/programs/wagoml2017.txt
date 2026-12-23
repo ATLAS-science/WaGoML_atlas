@@ -1,0 +1,11 @@
+# WaGoML 2017 (2nd WaGoML), held with SOCG 2017
+# source: https://users.cs.utah.edu/~jeffp/WaGoML/index2017.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Jinhui Xu {Jinhui Xu Dblpcexgedhyb} [organizer]; Jeff M. Phillips {Jeff M. Phillips Dblpbhxdjdd} [organizer]
+@session Programme | 
+@invited Metric denoising: A geometric perspective | Yusu Wang {Yusu Wang Dblpcixfhefyb}
+@invited Federated Model for Surveillance and Non-Cooperative CCTV Face Recognition | Brian C. Lovell {Brian C. Lovell Dblpajxcdeh}
+@invited Algorithms and Data Structures in Spaces of Curves | Anne Driemel {Anne Driemel Dblpdjxiaaa}
+@invited On the computational hardness of DBSCAN: From Static to Dynamic | Yufei Tao {Yufei Tao Dblptxyufeitao}

@@ -1,0 +1,14 @@
+# WaGoML 2022 (6th WaGoML), held with SOCG 2022
+# source: https://users.cs.utah.edu/~jeffp/WaGoML/index2022.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Hu Ding {Hu Ding Dblphexjhjeyd} [organizer]; Mustafa Hajij {Mustafa Hajij Dblpbifxbbbj} [organizer]; Jeff M. Phillips {Jeff M. Phillips Dblpbhxdjdd} [organizer]
+@session Programme | 
+@talk Coresets for the k-Center Problem with Outliers | Leyla Biabani {Leyla Biabani Dblpdahxeegg}; Mark de Berg {Mark de Berg Dblpbxmarkdeberg}; Morteza Monemizadeh {Morteza Monemizadeh Dblpbbxedcc}
+@talk The QR Decomposition for Radial Neural Networks | Iordan Ganev {Iordan Ganev Dblpcgaxjbfj}; Twan van Laarhoven {Twan van Laarhoven Dblpjdxbadgh}; Robin Walters {Robin Walters Dblpcfixdebg}
+@talk The Influence of Dimensions on the Complexity of Computing Decision Trees | Jules Wulms {Jules Wulms Dblpbffxedgb}; Stephen G. Kobourov {Stephen G. Kobourov Dblpjixcieb}; Maarten Löffler {Maarten Löffler Dblpegxgeci}; Fabrizio Montecchiani {Fabrizio Montecchiani Dblpegxbacgh}; Marcin Pilipczuk {Marcin Pilipczuk Dblpajxegdg}; Ignaz Rutter {Ignaz Rutter Dblpjjxee}; Raimund Seidel {Raimund Seidel Dblpsxraimundseidel}; Manuel Sorge {Manuel Sorge Dblpfexddhb}
+@invited Signal Processing on Graphs and Complexes | Michael T. Schaub {Michael T. Schaub Dblphcxbacgd}
+@talk Maximum Likelihood Thresholds via Graph Rigidity | Louis Theran {Louis Theran Dblpbcxeffh}; Daniel Irving Bernstein {Daniel Irving Bernstein Dblpbfexggff}; Sean Dewar {Sean Dewar Dblpcgbxdaja}; Steven J. Gortler {Steven J. Gortler Dblpigxdheh}; Anthony Nixon {Anthony Nixon Dblpebxbajgd}; Meera Sitharam {Meera Sitharam Dblpihxbfec}
+@talk Persistent Homology for Trojan Detection | Chao Chen {Chao Chen Dblpggxdabjybc}; Songzhu Zheng {Songzhu Zheng Dblpccgxejcf}; Yikai Zhang {Yikai Zhang Dblpcbfxdjgcyd}; Hubert Wagner {Hubert Wagner Dblpbbxehca}; Mayank Goswami {Mayank Goswami Dblpjaxjggb}
+@talk Fiber Bundle Morphisms as a Framework for Modeling Many-to-Many Maps | Elizabeth Coda {Elizabeth Coda Dblpdbhxadah}; Nico Courts {Nico Courts Dblpchfxdchh}; Colby Wight {Colby Wight Dblpcidxgeif}; Loc Truong {Loc Truong Dblpcgdxhbeg}; WoongJo Choi {WoongJo Choi Dblpcjhxcjbd}; Charles Godfrey {Charles Godfrey Dblpdbhxaagg}; Tegan Emerson {Tegan Emerson Dblpbfjxjfja}; Keerti Kappagantula {Keerti Kappagantula Dblpcjhxeadb}; Henry Kvinge {Henry Kvinge Dblpccdxedfg}

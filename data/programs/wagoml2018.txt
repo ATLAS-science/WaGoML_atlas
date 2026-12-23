@@ -1,0 +1,11 @@
+# WaGoML 2018 (3rd WaGoML), held with SOCG 2018
+# source: https://users.cs.utah.edu/~jeffp/WaGoML/index2018.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Jinhui Xu {Jinhui Xu Dblpcexgedhyb} [organizer]; Anne Driemel {Anne Driemel Dblpdjxiaaa} [organizer]; Jeff M. Phillips {Jeff M. Phillips Dblpbhxdjdd} [organizer]
+@session Programme | 
+@invited Stratification Learning with Computational Topology: Overview, Challenges, and Opportunities | Bei Wang {Bei Wang Dblpaixgdjbyb}
+@invited Topological Data Analysis for Roads and Histology | Brittany Terese Fasy {Brittany Terese Fasy Dblpfcxhchc}
+@invited Practical Theory for Geometric Center Based Clustering | Melanie Schmidt {Melanie Schmidt Dblpghxhcceyb}
+@invited Randomized Projections for Geometric Search in High Dimension | Ioannis Z. Emiris {Ioannis Z. Emiris Dblpexizemiris}
