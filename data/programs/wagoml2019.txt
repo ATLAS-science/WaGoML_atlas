@@ -1,0 +1,13 @@
+# WaGoML 2019 (4th WaGoML), held with SOCG 2019
+# source: https://users.cs.utah.edu/~jeffp/WaGoML/index2019.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Jinhui Xu {Jinhui Xu Dblpcexgedhyb} [organizer]; Jeff M. Phillips {Jeff M. Phillips Dblpbhxdjdd} [organizer]
+@session Programme | 
+@invited A Primer on the Geometry in Machine Learning (tutorial) | Jeff M. Phillips {Jeff M. Phillips Dblpbhxdjdd}
+@talk Condensation for the Approximate Nearest-Neighbor Rule | Alejandro Flores-Velazco {Alejandro Flores-Velazco Dblpfcxbbeja}
+@talk Relative Error RKHS Embeddings for Gaussian Kernels | Wai Ming Tai {Wai Ming Tai Dblpbfgxabbg}
+@invited Approaches to Robust Artificial Intelligence: Can Geometry Help? | Thomas G. Dietterich {Thomas G. Dietterich Dblpdxtgdietterich}
+@talk On the Geometry of Adversarial Examples | Marc Khoury {Marc Khoury Dblpdcxihfg}
+@talk A Topological Regularizer for Classifiers via Persistent Homology | Chao Chen {Chao Chen Dblpggxdabjybc}

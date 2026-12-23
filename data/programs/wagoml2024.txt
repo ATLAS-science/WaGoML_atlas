@@ -1,0 +1,14 @@
+# WaGoML 2024 (8th WaGoML), held with SOCG 2024
+# source: https://users.cs.utah.edu/~jeffp/WaGoML/index.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Alexander Munteanu {Alexander Munteanu Dblpbefxddia} [organizer]; Jeff M. Phillips {Jeff M. Phillips Dblpbhxdjdd} [organizer]
+@session Programme | 
+@talk Quantifying Geometric-Topological Interactions using Mixup Barcodes | Hubert Wagner {Hubert Wagner Dblpbbxehca}; Nickolas Arustamyan {Nickolas Arustamyan Dblpdhbxcjej}; Matthew Wheeler {Matthew Wheeler Dblpbhaxebej}; Peter Bubenik {Peter Bubenik Dblpebxchf}
+@talk Do Language Models See a Space? | Jan Hula {Jan Hula Dblpcaaxjjcj}; Jiri Janecek {Jiri Janecek Dblpcaixfide}; David Mojzisek {David Mojzisek Dblpdadxbfcj}; Mikolas Janota {Mikolas Janota Dblpfgxcece}
+@talk Box Filtration | Bala Krishnamoorthy {Bala Krishnamoorthy Dblpfdxgei}; Enrique Alvarado {Enrique Alvarado Dblpchfxhebf}; Prashant Gupta {Prashant Gupta Dblpidxjabd}
+@talk Diffusion Geometry for Machine Learning | Iolo Jones {Iolo Jones Dblpdgaxbahg}
+@invited Learning from Data with Geometric Properties | Dimitrios Gunopulos {Dimitrios Gunopulos Dblpgxdimitriosgunopulos}
+@talk The Survival Analysis of Topological Features of Knowledge Networks | Lori Ziegelmeier {Lori Ziegelmeier Dblpgjxbajgc}; Russell J. Funk {Russell J. Funk Dblpbcdxehhi}; Jingyi Guan {Jingyi Guan Dblpjjxjagc}; Jason Owen-Smith {Jason Owen-Smith Dblpaexiabb}; Adam Schroeder {Adam Schroeder Dblpbjfxffba}
+@talk Improved learning via k-DTW: a novel dissimilarity measure for curves | Alexander Munteanu {Alexander Munteanu Dblpbefxddia}; Amer Krivošija {Amer Krivošija Dblpbhdxefjd}; André Nusser {André Nusser Dblpbegxjgia}; Chris Schwiegelshohn {Chris Schwiegelshohn Dblpeixhbid}

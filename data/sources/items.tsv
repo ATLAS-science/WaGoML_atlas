@@ -1,0 +1,80 @@
+# One row per programme item of WaGoML. Read by tools/import_items.py.
+year	kind	title	people	source
+2016	session	Organizers		http://sysrun.haifa.il.ibm.com/hrl/wogaml2016/program.shtml
+2016	talk	Organizing committee	Jonathan Lenchner [organizer]#55/4161;Eli Packer [organizer]#60/4286;Jeff M. Phillips [organizer]#17/3933;Jinhui Xu [organizer]#24/6437-1	http://sysrun.haifa.il.ibm.com/hrl/wogaml2016/program.shtml
+2016	session	Programme		http://sysrun.haifa.il.ibm.com/hrl/wogaml2016/program.shtml
+2016	invited	New Algorithms for Similarity Search in High Dimensions	Piotr Indyk#i/PiotrIndyk	http://sysrun.haifa.il.ibm.com/hrl/wogaml2016/program.shtml
+2016	talk	High Dimensional Mode Estimation via Graphical Models	Chao Chen#66/3019-12	http://sysrun.haifa.il.ibm.com/hrl/wogaml2016/program.shtml
+2016	talk	Declutter and Resample: Towards parameter free denoising	Mickaël Buchet#131/6648;Tamal K. Dey#d/TamalKDey;Jiayuan Wang#130/7844;Yusu Wang#28/5745-1	http://sysrun.haifa.il.ibm.com/hrl/wogaml2016/program.shtml
+2016	invited	The Geometry of Interactive Learning	Sanjoy Dasgupta#34/5967	http://sysrun.haifa.il.ibm.com/hrl/wogaml2016/program.shtml
+2016	talk	Persistent Homology of Classifier Decision Boundaries	Kush R. Varshney#02/3069;Karthikeyan Natesan Ramamurthy#58/7800	http://sysrun.haifa.il.ibm.com/hrl/wogaml2016/program.shtml
+2016	talk	Consistent Estimation of the Graphon Cluster Tree	Justin Eldridge#164/7473;Mikhail Belkin#41/2337;Yusu Wang#28/5745-1	http://sysrun.haifa.il.ibm.com/hrl/wogaml2016/program.shtml
+2016	talk	A Geometric Approach for K-Means Clustering with Distributed Dimensions	Hu Ding#74/9794-3;Yu Liu#;Lingxiao Huang#119/4814;Jian Li#33/5448-15	http://sysrun.haifa.il.ibm.com/hrl/wogaml2016/program.shtml
+2016	talk	Global completability of matrix factorizations	Cyril J. Stark#156/0298	http://sysrun.haifa.il.ibm.com/hrl/wogaml2016/program.shtml
+2017	session	Organizers		https://users.cs.utah.edu/~jeffp/WaGoML/index2017.html
+2017	talk	Organizing committee	Jinhui Xu [organizer]#24/6437-1;Jeff M. Phillips [organizer]#17/3933	https://users.cs.utah.edu/~jeffp/WaGoML/index2017.html
+2017	session	Programme		https://users.cs.utah.edu/~jeffp/WaGoML/index2017.html
+2017	invited	Metric denoising: A geometric perspective	Yusu Wang#28/5745-1	https://users.cs.utah.edu/~jeffp/WaGoML/index2017.html
+2017	invited	Federated Model for Surveillance and Non-Cooperative CCTV Face Recognition	Brian C. Lovell#09/2347	https://users.cs.utah.edu/~jeffp/WaGoML/index2017.html
+2017	invited	Algorithms and Data Structures in Spaces of Curves	Anne Driemel#39/8000	https://users.cs.utah.edu/~jeffp/WaGoML/index2017.html
+2017	invited	On the computational hardness of DBSCAN: From Static to Dynamic	Yufei Tao#t/YufeiTao	https://users.cs.utah.edu/~jeffp/WaGoML/index2017.html
+2018	session	Organizers		https://users.cs.utah.edu/~jeffp/WaGoML/index2018.html
+2018	talk	Organizing committee	Jinhui Xu [organizer]#24/6437-1;Anne Driemel [organizer]#39/8000;Jeff M. Phillips [organizer]#17/3933	https://users.cs.utah.edu/~jeffp/WaGoML/index2018.html
+2018	session	Programme		https://users.cs.utah.edu/~jeffp/WaGoML/index2018.html
+2018	invited	Stratification Learning with Computational Topology: Overview, Challenges, and Opportunities	Bei Wang#08/6391-1	https://users.cs.utah.edu/~jeffp/WaGoML/index2018.html
+2018	invited	Topological Data Analysis for Roads and Histology	Brittany Terese Fasy#52/7272	https://users.cs.utah.edu/~jeffp/WaGoML/index2018.html
+2018	invited	Practical Theory for Geometric Center Based Clustering	Melanie Schmidt#67/7224-1	https://users.cs.utah.edu/~jeffp/WaGoML/index2018.html
+2018	invited	Randomized Projections for Geometric Search in High Dimension	Ioannis Z. Emiris#e/IZEmiris	https://users.cs.utah.edu/~jeffp/WaGoML/index2018.html
+2019	session	Organizers		https://users.cs.utah.edu/~jeffp/WaGoML/index2019.html
+2019	talk	Organizing committee	Jinhui Xu [organizer]#24/6437-1;Jeff M. Phillips [organizer]#17/3933	https://users.cs.utah.edu/~jeffp/WaGoML/index2019.html
+2019	session	Programme		https://users.cs.utah.edu/~jeffp/WaGoML/index2019.html
+2019	invited	A Primer on the Geometry in Machine Learning (tutorial)	Jeff M. Phillips#17/3933	https://users.cs.utah.edu/~jeffp/WaGoML/index2019.html
+2019	talk	Condensation for the Approximate Nearest-Neighbor Rule	Alejandro Flores-Velazco#52/11490	https://users.cs.utah.edu/~jeffp/WaGoML/index2019.html
+2019	talk	Relative Error RKHS Embeddings for Gaussian Kernels	Wai Ming Tai#156/0116	https://users.cs.utah.edu/~jeffp/WaGoML/index2019.html
+2019	invited	Approaches to Robust Artificial Intelligence: Can Geometry Help?	Thomas G. Dietterich#d/TGDietterich	https://users.cs.utah.edu/~jeffp/WaGoML/index2019.html
+2019	talk	On the Geometry of Adversarial Examples	Marc Khoury#32/8756	https://users.cs.utah.edu/~jeffp/WaGoML/index2019.html
+2019	talk	A Topological Regularizer for Classifiers via Persistent Homology	Chao Chen#66/3019-12	https://users.cs.utah.edu/~jeffp/WaGoML/index2019.html
+2021	session	Organizers		https://users.cs.utah.edu/~jeffp/WaGoML/index2021.html
+2021	talk	Organizing committee	Hu Ding [organizer]#74/9794-3;Jeff M. Phillips [organizer]#17/3933	https://users.cs.utah.edu/~jeffp/WaGoML/index2021.html
+2021	session	Programme		https://users.cs.utah.edu/~jeffp/WaGoML/index2021.html
+2021	invited	Geometry and Landscape for Nonconvex Functions	Rong Ge#89/6869-1	https://users.cs.utah.edu/~jeffp/WaGoML/index2021.html
+2021	talk	Optimal Algorithms for Range Searching over Multi-Armed Bandits	Siddharth Barman#63/478;Ramakrishnan Krishnamurthy#292/2668;Saladi Rahul#46/8409	https://users.cs.utah.edu/~jeffp/WaGoML/index2021.html
+2021	talk	Geometric Disentanglement by Random Convex Polytopes	Michael Joswig#85/3641;Marek Kaluba#218/3831;Lukas Ruff#222/9848	https://users.cs.utah.edu/~jeffp/WaGoML/index2021.html
+2021	talk	Obstructing Classification Via Projection	Pantea Haghighatkhah#293/6614;Wouter Meulemans#30/8434;Bettina Speckmann#s/BettinaSpeckmann;Jérôme Urhausen#153/1299;Kevin Verbeek#79/4748	https://users.cs.utah.edu/~jeffp/WaGoML/index2021.html
+2021	talk	Classification based on Topological Data Analysis	Rolando Kindelan#284/9503;José Frías#284/8865;Mauricio Cerda#89/2682;Nancy Hitschfeld#h/NancyHitschfeldKahler	https://users.cs.utah.edu/~jeffp/WaGoML/index2021.html
+2021	talk	Fuzzy Simplicial Networks: A Topology-Inspired Model to Improve Task Generalization in Few-shot Learning	Henry Kvinge#223/4356;Zachary New#275/3579;Nico Courts#275/3277;Jung H. Lee#29/1029-2;Lauren A. Phillips#275/3292;Courtney D. Corley#27/1262;Aaron Tuor#195/8161;Andrew Avila#275/3075;Nathan O. Hodas#74/11471	https://users.cs.utah.edu/~jeffp/WaGoML/index2021.html
+2021	talk	Geometric Message Passing Schemes with Cell Complex Neural Networks	Mustafa Hajij#185/1119;Kyle Istvan#274/1003;Ghada Zamzmi#258/8989	https://users.cs.utah.edu/~jeffp/WaGoML/index2021.html
+2021	talk	Training Neural Networks is ER-complete	Mikkel Abrahamsen#129/6231;Linda Kleist#154/5457;Tillmann Miltzow#37/8210	https://users.cs.utah.edu/~jeffp/WaGoML/index2021.html
+2021	talk	Truncated Log-concave Sampling with Reflective Hamiltonian Monte Carlo	Apostolos Chalkis#217/2087;Vissarion Fisikopoulos#47/9364;Marios Papachristou#141/6361;Elias P. Tsigaridas#77/4694	https://users.cs.utah.edu/~jeffp/WaGoML/index2021.html
+2021	talk	Boundary-Sensitive Approach for Approximate Nearest-Neighbor Classification	Alejandro Flores-Velazco#52/11490;David M. Mount#m/DavidMMount	https://users.cs.utah.edu/~jeffp/WaGoML/index2021.html
+2022	session	Organizers		https://users.cs.utah.edu/~jeffp/WaGoML/index2022.html
+2022	talk	Organizing committee	Hu Ding [organizer]#74/9794-3;Mustafa Hajij [organizer]#185/1119;Jeff M. Phillips [organizer]#17/3933	https://users.cs.utah.edu/~jeffp/WaGoML/index2022.html
+2022	session	Programme		https://users.cs.utah.edu/~jeffp/WaGoML/index2022.html
+2022	talk	Coresets for the k-Center Problem with Outliers	Leyla Biabani#307/4466;Mark de Berg#b/MarkdeBerg;Morteza Monemizadeh#11/4322	https://users.cs.utah.edu/~jeffp/WaGoML/index2022.html
+2022	talk	The QR Decomposition for Radial Neural Networks	Iordan Ganev#260/9159;Twan van Laarhoven#93/10367;Robin Walters#258/3416	https://users.cs.utah.edu/~jeffp/WaGoML/index2022.html
+2022	talk	The Influence of Dimensions on the Complexity of Computing Decision Trees	Jules Wulms#155/4361;Stephen G. Kobourov#98/2841;Maarten Löffler#46/6428;Fabrizio Montecchiani#46/10267;Marcin Pilipczuk#09/4636;Ignaz Rutter#99/44;Raimund Seidel#s/RaimundSeidel;Manuel Sorge#54/3371	https://users.cs.utah.edu/~jeffp/WaGoML/index2022.html
+2022	invited	Signal Processing on Graphs and Complexes	Michael T. Schaub#72/10263	https://users.cs.utah.edu/~jeffp/WaGoML/index2022.html
+2022	talk	Maximum Likelihood Thresholds via Graph Rigidity	Louis Theran#12/4557;Daniel Irving Bernstein#154/6655;Sean Dewar#261/3090;Steven J. Gortler#86/3747;Anthony Nixon#41/10963;Meera Sitharam#87/1542	https://users.cs.utah.edu/~jeffp/WaGoML/index2022.html
+2022	talk	Persistent Homology for Trojan Detection	Chao Chen#66/3019-12;Songzhu Zheng#226/4925;Yikai Zhang#215/3962-3;Hubert Wagner#11/4720;Mayank Goswami#90/9661	https://users.cs.utah.edu/~jeffp/WaGoML/index2022.html
+2022	talk	Fiber Bundle Morphisms as a Framework for Modeling Many-to-Many Maps	Elizabeth Coda#317/0307;Nico Courts#275/3277;Colby Wight#283/6485;Loc Truong#263/7146;WoongJo Choi#297/2913;Charles Godfrey#317/0066;Tegan Emerson#159/9590;Keerti Kappagantula#297/4031;Henry Kvinge#223/4356	https://users.cs.utah.edu/~jeffp/WaGoML/index2022.html
+2023	session	Organizers		https://users.cs.utah.edu/~jeffp/WaGoML/index2023.html
+2023	talk	Organizing committee	Hubert Wagner [organizer]#11/4720;Jeff M. Phillips [organizer]#17/3933	https://users.cs.utah.edu/~jeffp/WaGoML/index2023.html
+2023	session	Programme		https://users.cs.utah.edu/~jeffp/WaGoML/index2023.html
+2023	talk	Topology of Artificial Neuron Activations	Bei Wang#08/6391-1;Archit Rathore#250/3875;Yichu Zhou#169/1280;Vivek Srikumar#37/44	https://users.cs.utah.edu/~jeffp/WaGoML/index2023.html
+2023	talk	Topological Optimization with Big Steps	Arnur Nigmetov#173/4724;Dmitriy Morozov#80/5570	https://users.cs.utah.edu/~jeffp/WaGoML/index2023.html
+2023	talk	A Normalized Bottleneck Distance on Persistence Diagrams and Homology Preservation under Dimension Reduction	Bala Krishnamoorthy#53/648;Nathan May#349/2749	https://users.cs.utah.edu/~jeffp/WaGoML/index2023.html
+2023	invited	Revisiting the Economics of Large Language Models with Neural Scaling Laws and Dynamic Sparsity	Anshumali Shrivastava#63/9828	https://users.cs.utah.edu/~jeffp/WaGoML/index2023.html
+2023	talk	Topological Representation and Topological Uncertainty for Biomedical Image Analysis	Chao Chen#66/3019-12;Xiaoling Hu#59/11113-2;Dimitris Samaras#s/DimitrisSamaras	https://users.cs.utah.edu/~jeffp/WaGoML/index2023.html
+2023	talk	GRIL: A 2-parameter Persistence Based Vectorization for Machine Learning	Shreyas N. Samaga#283/5866;Cheng Xin#168/8972;Soham Mukherjee#228/9237;Tamal K. Dey#d/TamalKDey	https://users.cs.utah.edu/~jeffp/WaGoML/index2023.html
+2023	talk	Improved stability results for the medial axis	Mathijs Wintraecken#147/5373;Hana Dal Poz Kourimská#322/9054;André Lieutier#13/5075	https://users.cs.utah.edu/~jeffp/WaGoML/index2023.html
+2023	talk	Nearly Optimal Steiner Trees using Graph Neural Network Assisted Monte Carlo Tree Search	Reyan Ahmed#198/1092;Mithun Ghosh#237/9824;Kwang-Sung Jun#88/8411;Stephen G. Kobourov#98/2841	https://users.cs.utah.edu/~jeffp/WaGoML/index2023.html
+2024	session	Organizers		https://users.cs.utah.edu/~jeffp/WaGoML/index.html
+2024	talk	Organizing committee	Alexander Munteanu [organizer]#145/3380;Jeff M. Phillips [organizer]#17/3933	https://users.cs.utah.edu/~jeffp/WaGoML/index.html
+2024	session	Programme		https://users.cs.utah.edu/~jeffp/WaGoML/index.html
+2024	talk	Quantifying Geometric-Topological Interactions using Mixup Barcodes	Hubert Wagner#11/4720;Nickolas Arustamyan#371/2949;Matthew Wheeler#170/4149;Peter Bubenik#41/275	https://users.cs.utah.edu/~jeffp/WaGoML/index.html
+2024	talk	Do Language Models See a Space?	Jan Hula#200/9929;Jiri Janecek#208/5834;David Mojzisek#303/1529;Mikolas Janota#56/2424	https://users.cs.utah.edu/~jeffp/WaGoML/index.html
+2024	talk	Box Filtration	Bala Krishnamoorthy#53/648;Enrique Alvarado#275/7415;Prashant Gupta#83/9013	https://users.cs.utah.edu/~jeffp/WaGoML/index.html
+2024	talk	Diffusion Geometry for Machine Learning	Iolo Jones#360/1076	https://users.cs.utah.edu/~jeffp/WaGoML/index.html
+2024	invited	Learning from Data with Geometric Properties	Dimitrios Gunopulos#g/DimitriosGunopulos	https://users.cs.utah.edu/~jeffp/WaGoML/index.html
+2024	talk	The Survival Analysis of Topological Features of Knowledge Networks	Lori Ziegelmeier#69/10962;Russell J. Funk#123/4778;Jingyi Guan#99/9062;Jason Owen-Smith#04/8011;Adam Schroeder#195/5510	https://users.cs.utah.edu/~jeffp/WaGoML/index.html
+2024	talk	Improved learning via k-DTW: a novel dissimilarity measure for curves	Alexander Munteanu#145/3380;Amer Krivošija#173/4593;André Nusser#146/9680;Chris Schwiegelshohn#48/7183	https://users.cs.utah.edu/~jeffp/WaGoML/index.html

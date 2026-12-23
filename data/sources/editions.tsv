@@ -1,0 +1,10 @@
+# One row per edition of WaGoML. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2016	1	stoc	June 18, 2016	Cambridge, MA, USA	http://sysrun.haifa.il.ibm.com/hrl/wogaml2016/program.shtml
+2	2017	2	socg	July 6, 2017	Brisbane, Australia	https://users.cs.utah.edu/~jeffp/WaGoML/index2017.html
+3	2018	3	socg	June 11, 2018	Budapest, Hungary	https://users.cs.utah.edu/~jeffp/WaGoML/index2018.html
+4	2019	4	socg	June 20, 2019	Portland, OR, USA	https://users.cs.utah.edu/~jeffp/WaGoML/index2019.html
+5	2021	5	socg	June 8, 2021	Buffalo, NY, USA, online	https://users.cs.utah.edu/~jeffp/WaGoML/index2021.html
+6	2022	6	socg	June 10, 2022	Berlin, Germany	https://users.cs.utah.edu/~jeffp/WaGoML/index2022.html
+7	2023	7	socg	June 15, 2023	Dallas, TX, USA	https://users.cs.utah.edu/~jeffp/WaGoML/index2023.html
+8	2024	8	socg	June 13, 2024	Athens, Greece	https://users.cs.utah.edu/~jeffp/WaGoML/index.html

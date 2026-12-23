@@ -1,0 +1,22 @@
+# Settings of the WaGoML atlas. Read by tools/build_atlas.py.
+id: wagoml
+short: "WaGoML"
+name: "Workshop on Geometry and Machine Learning"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/WaGoML_atlas
+site: https://atlas-science.github.io/WaGoML_atlas/
+intro: >-
+  Every circle is a person who took part in WaGoML, the Workshop on Geometry and Machine Learning:
+  a workshop on the help that geometry gives to machine learning.
+  The first meeting was held in 2016 on the joint workshop day of STOC, the symposium on theory of computing, and SoCG, the symposium on computational geometry. Since 2017 it has met with SoCG.
+  The programme has talks only, no written papers, so a line joins people who organized the workshop or gave a talk together.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programmes come from the pages of the workshop (their addresses are in data/sources/editions.tsv).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: meetings after 2024.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

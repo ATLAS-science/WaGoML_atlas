@@ -1,0 +1,22 @@
+# All WaGoML workshops. host = the bigger conference it was held together with: stoc = STOC (ACM Symposium on Theory of Computing), socg = SoCG (Symposium on Computational Geometry).
+# In the joint atlas of all conferences the galaxy of this workshop lies partly inside each host galaxy,
+# as much as its share of the editions held there.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number is in the comment
+# year     year it took place
+# dates    dates of the workshop
+# place    city and country: the place of the host conference that year
+# web      the record of the proceedings (dblp page or DOI) or the programme page
+# program  the file in data/programs/ with its papers ("" = not found yet)
+# checked  true when the dates were read and the papers are in
+# host     the conference it was held together with that year (no field: it met on its own)
+# Made by tools/import_items.py from data/sources/editions.tsv.
+
+- {n: 1, year: 2016, dates: "June 18, 2016", place: "Cambridge, MA, USA", web: "http://sysrun.haifa.il.ibm.com/hrl/wogaml2016/program.shtml", program: "wagoml2016.txt", checked: true, host: stoc}   # 1st WaGoML
+- {n: 2, year: 2017, dates: "July 6, 2017", place: "Brisbane, Australia", web: "https://users.cs.utah.edu/~jeffp/WaGoML/index2017.html", program: "wagoml2017.txt", checked: true, host: socg}   # 2nd WaGoML
+- {n: 3, year: 2018, dates: "June 11, 2018", place: "Budapest, Hungary", web: "https://users.cs.utah.edu/~jeffp/WaGoML/index2018.html", program: "wagoml2018.txt", checked: true, host: socg}   # 3rd WaGoML
+- {n: 4, year: 2019, dates: "June 20, 2019", place: "Portland, OR, USA", web: "https://users.cs.utah.edu/~jeffp/WaGoML/index2019.html", program: "wagoml2019.txt", checked: true, host: socg}   # 4th WaGoML
+- {n: 5, year: 2021, dates: "June 8, 2021", place: "Buffalo, NY, USA, online", web: "https://users.cs.utah.edu/~jeffp/WaGoML/index2021.html", program: "wagoml2021.txt", checked: true, host: socg}   # 5th WaGoML
+- {n: 6, year: 2022, dates: "June 10, 2022", place: "Berlin, Germany", web: "https://users.cs.utah.edu/~jeffp/WaGoML/index2022.html", program: "wagoml2022.txt", checked: true, host: socg}   # 6th WaGoML
+- {n: 7, year: 2023, dates: "June 15, 2023", place: "Dallas, TX, USA", web: "https://users.cs.utah.edu/~jeffp/WaGoML/index2023.html", program: "wagoml2023.txt", checked: true, host: socg}   # 7th WaGoML
+- {n: 8, year: 2024, dates: "June 13, 2024", place: "Athens, Greece", web: "https://users.cs.utah.edu/~jeffp/WaGoML/index.html", program: "wagoml2024.txt", checked: true, host: socg}   # 8th WaGoML
